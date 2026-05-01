@@ -1,0 +1,25 @@
+{
+  "name": "product-supplier-management-cds",
+  "version": "1.0.0",
+  "devDependencies": {
+    "@sap/cds-dk": "^9.7.2"
+  },
+  "cds": {
+    "requires": {
+      "[hybrid]": {
+        "db": "hana"
+      },
+      "[development]": {
+        "auth": "mocked",
+        "db": "sqlite"
+      },
+      "[cloud]": {
+        "auth": "mocked"
+      }
+    }
+  },
+  "dependencies": {
+    "@cap-js/hana": "^2.8.0",
+    "@cap-js/sqlite": "^2.4.0"
+  }
+}

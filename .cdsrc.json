@@ -1,0 +1,11 @@
+{
+  "requires": {
+    "[hybrid]": {
+      "db": "hana"
+    },
+    "[production]": {
+      "auth": "xsuaa"
+    },
+    "db": "hana"
+  }
+}
